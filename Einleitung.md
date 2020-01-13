@@ -1,11 +1,12 @@
 Das Ziel des zweitägigen IOT Hackathons am Herman Hollerith Zentrum (HHZ), in Böblingen ist es mit IOT Technologien umzugehen und diese praktisch anwenden zu können, um somit die Forschung am HHZ zu unterstützen. Das Thema sind eingebettete digitale Services in Alltagsroutinen.
 
 Unser Anwendungsprojekt befasst sich mit der natürlichsprachlichen Interaktion (z.B. Amazon Alexa).
-![Amazon-Alexa](https://media.nbb-cdn.de/images/products/620000/628746/Dot_black_2.jpg?size=2800)
+![Amazon-Alexa](https://bilder.t-online.de/b/85/87/49/04/id_85874904/610/tid_da/das-herstellerbild-zeigt-ein-amazon-echo-dot-die-innenminister-wollen-die-daten-von-solchen-sprachassistenten-auswerten-und-vor-gericht-verwenden-koennen-.jpg)
 
 Wer kennt es nicht, es ist bereits 8 Uhr, der Dozent möchte die Vorlesung beginnen, weiß jedoch nicht ob alle Studierenden anwesend sind und ob er noch einige Minuten warten soll, bis die restlichen Studieren eintrudeln. 
 Andere Dozenten führen Anwesenheitslisten über die Studierenden und möchten sich vergewissern, dass auch alle da sind, ohne jede Vorlesung eine Liste durchzugeben 
-_Nett gemeinter Hinweis an alle Dozenten die immernoch auf dieses Verfahren schwören: Vergleichen Sie Ihre Liste mit den tatsächlich anwesenden Studierenden. Sie werden verblüfft sein :) _
+
+_Nett gemeinter Hinweis an alle Dozenten die immernoch auf dieses Verfahren schwören: Vergleichen Sie Ihre Liste mit den tatsächlich anwesenden Studierenden. Sie werden verblüfft sein :)_
 
 Es muss doch eine einfachere Lösung geben, um alle Studierende zu zählen?
 
