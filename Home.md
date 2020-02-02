@@ -4,7 +4,8 @@
 Unser Projekt "Smart Classroom" wurde im Januar 2020 im Rahmen eines zweitägigen Hackathons am Herman Hollerith Zentrum, in Böblingen, durchgeführt.
 Hier findest du alle wichtigen Informationen rund um den Hackathon!
 
-https://github.com/giaru/IoT/blob/master/Pr%C3%A4sentation%20und%20Videos/SmartClassroom_IoT%20Hackathon.mp4
+[![Smart Classroom Video](/Bilder/1.%20Einleitung/mss-video.jpg)](https://www.youtube.com/watch?v=LWIsHo5xbl8 "Video auf Youtube abspielen")
 
+Auf das Bild oben oder [hier klicken](https://www.youtube.com/watch?v=LWIsHo5xbl8) um das Video auf Youtube anzuschauen.
 
 Viel Spaß!
