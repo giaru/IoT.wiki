@@ -8,7 +8,7 @@ Hier findest du alle wichtigen Informationen rund um den Hackathon!
 
 Auf das Bild oben oder [hier klicken](https://www.youtube.com/watch?v=LWIsHo5xbl8) um das Video auf Youtube anzuschauen.
 
-[![Smart Classroom Video 2](/Bilder/1.%20Einleitung/rp-video.png)](https://www.youtube.com/watch?v=c-ecEOi3SvM "Video auf Youtube abspielen")
+[![Smart Classroom Video 2](../../IoT/raw/master/Bilder/1.%20Einleitung/rp-video.png)](https://www.youtube.com/watch?v=c-ecEOi3SvM "Video auf Youtube abspielen")
 
 Auf das Bild oben oder [hier klicken](https://www.youtube.com/watch?v=c-ecEOi3SvM) um das Video auf Youtube anzuschauen.
 
